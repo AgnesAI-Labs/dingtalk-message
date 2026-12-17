@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "dingtalk-message",
+  "version": "0.3.0",
+  "canonicalId": "npm:dingtalk-message@0.3.0",
+  "originRepo": "agentscope-ai/ReMe",
+  "sourceDigest": "sha256:216a35eb3977b64e43554ef469a944ff852fef8d4161534dfb4abbcfad974434",
+  "candidateDigest": "sha256:f6d5dc5244efabeeb0279b397ac138a2659c4eb6c8ec3f26c29cecfce872a0e9",
+  "updatedAt": "2026-12-17T18:19:37.986Z"
+}
